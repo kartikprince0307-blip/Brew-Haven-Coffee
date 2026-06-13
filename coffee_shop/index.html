@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Brew Haven Coffee - A premium, artisan coffee shop experience. Savor our hand-roasted espresso, cold brews, and fresh desserts in a cozy environment.">
+  <meta name="keywords" content="coffee shop, premium coffee, espresso, cold brew, bakery, Brew Haven, latte art, artisan café">
+  <meta name="author" content="Brew Haven Coffee">
+  <title>Brew Haven Coffee | Premium Artisan Café & Roastery</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="preloader" class="preloader">
+    <div class="loader-content">
+      <div class="coffee-cup">
+        <div class="steam-container">
+          <span class="steam-line"></span>
+          <span class="steam-line"></span>
+          <span class="steam-line"></span>
+        </div>
+        <div class="cup-body"></div>
+        <div class="cup-handle"></div>
+      </div>
+      <p class="loader-text">Roasting beans...</p>
+    </div>
+  </div>
+  <!-- Header / Navigation -->
+  <header id="header" class="header">
+    <div class="nav-container container">
+      <!-- Logo -->
+      <a href="#home" class="logo" id="logo-link">
+        <i class="fa-solid fa-mug-hot logo-icon"></i>
+        <span>Brew <span class="accent-text">Haven</span></span>
+      </a>
+      <!-- Desktop Menu Links -->
+      <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-link active" id="nav-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#menu" class="nav-link" id="nav-menu">Menu</a>
+        <a href="#why-choose" class="nav-link" id="nav-why-choose">Why Us</a>
+        <a href="#gallery" class="nav-link" id="nav-gallery">Gallery</a>
+        <a href="#testimonials" class="nav-link" id="nav-testimonials">Reviews</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+      <!-- Action Utilities -->
+      <div class="nav-utilities">
+        <!-- Search Toggle -->
+        <button class="util-btn" id="search-toggle" aria-label="Toggle Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <!-- Theme Toggle -->
+        <button class="util-btn" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+          <i class="fa-solid fa-moon theme-icon-dark"></i>
+          <i class="fa-solid fa-sun theme-icon-light"></i>
+        </button>
+        <!-- Shopping Cart Trigger -->
+        <button class="util-btn cart-trigger" id="cart-toggle" aria-label="View Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <!-- Mobile Hamburger -->
+        <button class="hamburger-menu" id="hamburger-toggle" aria-label="Toggle Mobile Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+    <!-- Search Overlay Dropdown -->
+    <div class="search-overlay" id="search-overlay">
+      <div class="search-box container">
+        <input type="text" id="search-input" placeholder="Search our artisan coffees and treats..." aria-label="Search items">
+        <button class="search-close-btn" id="search-close" aria-label="Close Search"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+  </header>
+  <!-- Main Content Layout -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-background" style="background-image: url('assets/hero_bg.png');"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <span class="hero-subtitle scroll-reveal delay-1">Est. 2016 • Pure Organic Sourcing</span>
+        <h1 class="hero-title scroll-reveal delay-2">Uncompromising quality in every cup.</h1>
+        <p class="hero-description scroll-reveal delay-3">Experience coffee engineered by passionate baristas. Hand-roasted beans, meticulous extraction, and a warm cozy space designed for creators and coffee lovers alike.</p>
+        <div class="hero-actions scroll-reveal delay-4">
+          <a href="#menu" class="btn btn-primary" id="hero-order-btn">Order Online <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#about" class="btn btn-secondary" id="hero-explore-btn">Discover Our Story</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <a href="#about" aria-label="Scroll Down"><i class="fa-solid fa-chevron-down floating-arrow"></i></a>
+      </div>
+    </section>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section section-padding">
+      <div class="container grid-2">
+        <!-- Visual Column -->
+        <div class="about-visual scroll-reveal">
+          <div class="image-wrapper">
+            <img src="assets/latte_art.png" alt="Brewing Fresh Cappuccino" class="about-img main-img">
+            <div class="accent-box">
+              <span class="accent-number">100%</span>
+              <span class="accent-text">Organic Arabica</span>
+            </div>
+          </div>
+        </div>
+        <!-- Narrative Column -->
+        <div class="about-narrative scroll-reveal delay-2">
+          <span class="section-subtitle">Our Heritage</span>
+          <h2 class="section-title">Crafting moments of pure inspiration since 2016</h2>
+          <p class="about-lead">At Brew Haven, coffee isn't just a beverage; it's a dedicated craft. We travel directly to small family-owned farms to source micro-lots of exceptional quality.</p>
+          <p class="about-body">Every batch of green coffee beans is roasted to perfection in our custom fluid-bed roaster, highlighting the unique terroir-driven flavor profiles of chocolate, citrus, and floral notes. From single-origin pour-overs to masterfully frothed flat whites, our mission is to deliver an unparalleled experience daily.</p>
+          
+          <div class="about-features">
+            <div class="about-feature-item">
+              <div class="feature-icon-circle"><i class="fa-solid fa-leaf"></i></div>
+              <div>
+                <h3>Sustainably Grown</h3>
+                <p>Fair-trade beans sourced directly from rain-forested micro-farms.</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <div class="feature-icon-circle"><i class="fa-solid fa-fire-burner"></i></div>
+              <div>
+                <h3>Artisanal Roasting</h3>
+                <p>Small-batch profile roasting to unlock complex aromatic compounds.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FEATURED MENU SECTION -->
+    <section id="menu" class="menu-section section-padding section-bg">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Savor the Craft</span>
+          <h2 class="section-title">Explore Our Curated Menu</h2>
+          <p class="section-description">Choose from our selection of premium single-origin brews, house espressos, and freshly baked pastries.</p>
+        </div>
+        <!-- Filter Controls -->
+        <div class="menu-filters scroll-reveal delay-1" id="menu-filters">
+          <button class="filter-btn active" data-filter="all" id="filter-all">All Items</button>
+          <button class="filter-btn" data-filter="hot" id="filter-hot">Hot Coffee</button>
+          <button class="filter-btn" data-filter="cold" id="filter-cold">Cold Brews</button>
+          <button class="filter-btn" data-filter="dessert" id="filter-dessert">Desserts</button>
+        </div>
+        <!-- Menu Grid -->
+        <div class="menu-grid scroll-reveal delay-2" id="menu-grid">
+          <!-- Item 1 -->
+          <article class="menu-item-card" data-category="hot" data-name="classic espresso">
+            <div class="card-image-container">
+              <img src="assets/latte_art.png" alt="Classic Espresso">
+              <span class="card-badge-category">Hot Coffee</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Classic Espresso</h3>
+                <span class="card-price">$3.50</span>
+              </div>
+              <p class="card-desc">Double shot of our house blend. Rich crema, bold body with intense notes of cocoa and roasted hazelnut.</p>
+              <div class="card-footer">
+                <div class="card-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <span>(4.9)</span>
+                </div>
+                <button class="btn btn-icon add-to-cart-btn" data-id="1" data-title="Classic Espresso" data-price="3.50" data-image="assets/latte_art.png" aria-label="Add Classic Espresso to Cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Item 2 -->
+          <article class="menu-item-card" data-category="hot" data-name="velvety cappuccino">
+            <div class="card-image-container">
+              <img src="assets/latte_art.png" alt="Velvety Cappuccino">
+              <span class="card-badge-category">Hot Coffee</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Velvety Cappuccino</h3>
+                <span class="card-price">$4.25</span>
+              </div>
+              <p class="card-desc">Espresso combined with equal parts steamed milk and thick milk foam, dusted with microplane cocoa.</p>
+              <div class="card-footer">
+                <div class="card-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                  <span>(4.8)</span>
+                </div>
+                <button class="btn btn-icon add-to-cart-btn" data-id="2" data-title="Velvety Cappuccino" data-price="4.25" data-image="assets/latte_art.png" aria-label="Add Velvety Cappuccino to Cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Item 3 -->
+          <article class="menu-item-card" data-category="cold" data-name="creamy iced latte">
+            <div class="card-image-container">
+              <img src="assets/cold_brew.png" alt="Creamy Iced Latte">
+              <span class="card-badge-category">Cold Brew</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Creamy Iced Latte</h3>
+                <span class="card-price">$4.75</span>
+              </div>
+              <p class="card-desc">Chilled espresso over whole organic milk and artisanal ice cubes, sweetened with pure cane syrup.</p>
+              <div class="card-footer">
+                <div class="card-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <span>(4.9)</span>
+                </div>
+                <button class="btn btn-icon add-to-cart-btn" data-id="3" data-title="Creamy Iced Latte" data-price="4.75" data-image="assets/cold_brew.png" aria-label="Add Creamy Iced Latte to Cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Item 4 -->
+          <article class="menu-item-card" data-category="cold" data-name="cold brew infusion">
+            <div class="card-image-container">
+              <img src="assets/cold_brew.png" alt="Signature Cold Brew">
+              <span class="card-badge-category">Cold Brew</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Signature Cold Brew</h3>
+                <span class="card-price">$5.00</span>
+              </div>
+              <p class="card-desc">18-hour cold steeped single-origin Ethiopian beans. Exceptionally smooth, low acidity with hints of blueberry.</p>
+              <div class="card-footer">
+                <div class="card-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <span>(5.0)</span>
+                </div>
+                <button class="btn btn-icon add-to-cart-btn" data-id="4" data-title="Signature Cold Brew" data-price="5.00" data-image="assets/cold_brew.png" aria-label="Add Signature Cold Brew to Cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Item 5 -->
+          <article class="menu-item-card" data-category="hot" data-name="hazelnut mocha">
+            <div class="card-image-container">
+              <img src="assets/latte_art.png" alt="Hazelnut Mocha">
+              <span class="card-badge-category">Hot Coffee</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Hazelnut Mocha</h3>
+                <span class="card-price">$4.95</span>
+              </div>
+              <p class="card-desc">Espresso blended with Belgian dark chocolate ganache, steamed milk, and roasted hazelnut syrup.</p>
+              <div class="card-footer">
+                <div class="card-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <span>(4.7)</span>
+                </div>
+                <button class="btn btn-icon add-to-cart-btn" data-id="5" data-title="Hazelnut Mocha" data-price="4.95" data-image="assets/latte_art.png" aria-label="Add Hazelnut Mocha to Cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Item 6 -->
+          <article class="menu-item-card" data-category="dessert" data-name="chocolate fudge cake">
+            <div class="card-image-container">
+              <img src="assets/dessert.png" alt="Decadent Fudge Cake">
+              <span class="card-badge-category">Dessert</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Decadent Fudge Cake</h3>
+                <span class="card-price">$6.50</span>
+              </div>
+              <p class="card-desc">Moist, layered chocolate cake with dark chocolate ganache. Exquisite when paired with a hot pour-over.</p>
+              <div class="card-footer">
+                <div class="card-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <span>(4.9)</span>
+                </div>
+                <button class="btn btn-icon add-to-cart-btn" data-id="6" data-title="Chocolate Fudge Cake" data-price="6.50" data-image="assets/dessert.png" aria-label="Add Chocolate Fudge Cake to Cart">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- WHY CHOOSE US SECTION -->
+    <section id="why-choose" class="why-section section-padding">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">The Haven Difference</span>
+          <h2 class="section-title">What Makes Our Brew Exceptional?</h2>
+          <p class="section-description">We design every touchpoint of your coffee experience to satisfy your senses and elevate your daily ritual.</p>
+        </div>
+        <div class="why-grid grid-4 scroll-reveal delay-1">
+          <!-- Card 1 -->
+          <div class="why-card">
+            <div class="why-card-icon"><i class="fa-solid fa-seedling"></i></div>
+            <h3>Direct Trade Beans</h3>
+            <p>We pay 40% above fair trade standards directly to farmers, ensuring premium crop selection and agricultural support.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="why-card">
+            <div class="why-card-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+            <h3>Certified Baristas</h3>
+            <p>Our passionate baristas undergo rigorous sensory testing and calibration to handle extractions like fine science.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="why-card">
+            <div class="why-card-icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <h3>Meticulous Service</h3>
+            <p>Enjoy quick order fulfillment without sacrificing the standard of slow-bar manual brew quality.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="why-card">
+            <div class="why-card-icon"><i class="fa-solid fa-couch"></i></div>
+            <h3>Cozy Environment</h3>
+            <p>Featuring acoustic dampening, ergonomic furniture, fast fiber Wi-Fi, and soothing jazz soundtracks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- STATISTICS SECTION -->
+    <section class="stats-section section-padding" id="stats">
+      <div class="stats-overlay"></div>
+      <div class="container grid-3 scroll-reveal">
+        <!-- Stat Item 1 -->
+        <div class="stat-item text-center">
+          <div class="stat-num" data-val="5000">0</div>
+          <p class="stat-title">Happy Customers Daily</p>
+        </div>
+        <!-- Stat Item 2 -->
+        <div class="stat-item text-center">
+          <div class="stat-num" data-val="50">0</div>
+          <p class="stat-title">Artisan Coffee Varieties</p>
+        </div>
+        <!-- Stat Item 3 -->
+        <div class="stat-item text-center">
+          <div class="stat-num" data-val="10">0</div>
+          <p class="stat-title">Years Crafting Coffee</p>
+        </div>
+      </div>
+    </section>
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery-section section-padding section-bg">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Visual Vibe</span>
+          <h2 class="section-title">Snapshots of Brew Haven</h2>
+          <p class="section-description">A glimpse inside our roasting house, cozy lounge corners, and delicious drinks.</p>
+        </div>
+        <!-- Gallery Grid -->
+        <div class="gallery-grid scroll-reveal delay-1" id="gallery-grid">
+          <div class="gallery-item" data-index="0" data-src="assets/hero_bg.png" data-caption="Warm, ambient cafe dining lounge">
+            <img src="assets/hero_bg.png" alt="Cozy Dining Area">
+            <div class="gallery-item-overlay">
+              <i class="fa-solid fa-expand gallery-item-icon"></i>
+              <span>Lounge Area</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="1" data-src="assets/latte_art.png" data-caption="Precise, velvety microfoam art">
+            <img src="assets/latte_art.png" alt="Barista Latte Art">
+            <div class="gallery-item-overlay">
+              <i class="fa-solid fa-expand gallery-item-icon"></i>
+              <span>Latte Art</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="2" data-src="assets/cold_brew.png" data-caption="Creamy specialty signature cold brew">
+            <img src="assets/cold_brew.png" alt="Creamy Cold Brew Infusion">
+            <div class="gallery-item-overlay">
+              <i class="fa-solid fa-expand gallery-item-icon"></i>
+              <span>Cold Brew Coffee</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="3" data-src="assets/dessert.png" data-caption="Freshly baked artisan fudge cake">
+            <img src="assets/dessert.png" alt="Chocolate Fudge Slice">
+            <div class="gallery-item-overlay">
+              <i class="fa-solid fa-expand gallery-item-icon"></i>
+              <span>Artisan Desserts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CUSTOMER REVIEWS (TESTIMONIALS) -->
+    <section id="testimonials" class="testimonials-section section-padding">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Community Words</span>
+          <h2 class="section-title">What Coffee Lovers Say</h2>
+          <p class="section-description">We take pride in the reviews and smiles of the community we build everyday.</p>
+        </div>
+        <div class="testimonials-slider scroll-reveal delay-1" id="testimonials-slider">
+          <!-- Review Card 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-user">
+              <div class="user-avatar-placeholder"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <h4>Kartik Singh</h4>
+                <span>Creative Director</span>
+              </div>
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Brew Haven is my absolute happy place. Their Ethiopian cold brew is smooth beyond belief, and the warm dark wood accents make it the perfect writing workspace."</p>
+          </div>
+          <!-- Review Card 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-user">
+              <div class="user-avatar-placeholder"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <h4>Himanshu Vishwakarms</h4>
+                <span>Software Architect</span>
+              </div>
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"If you care about correct espresso extraction ratios, this is the only spot in the city that gets it right. Their baristas are skilled professionals who respect the bean."</p>
+          </div>
+          <!-- Review Card 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-user">
+              <div class="user-avatar-placeholder"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <h4>Mayank Yadav</h4>
+                <span>Freelance Designer</span>
+              </div>
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <p class="testimonial-text">"The hazelnut mocha has this incredibly rich Belgian chocolate flavor that isn't overly sweet. Plus, the cozy acoustic environment is amazing for taking calls."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section section-padding section-bg">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Reach Out</span>
+          <h2 class="section-title">Get In Touch With Us</h2>
+          <p class="section-description">Have a question about our roastery, catering services, or just want to chat coffee?</p>
+        </div>
+        <div class="contact-layout grid-2 scroll-reveal delay-1">
+          <!-- Information and Map -->
+          <div class="contact-info-panel">
+            <div class="contact-detail-card">
+              <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h3>Roastery & Café Location</h3>
+                <p>423 Espresso Avenue, Grind & Drip District, NY 10011</p>
+              </div>
+            </div>
+            <div class="contact-detail-card">
+              <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h3>Phone & Reservations</h3>
+                <p>+1 (555) 234-9876</p>
+              </div>
+            </div>
+            <div class="contact-detail-card">
+              <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h3>Direct Email Support</h3>
+                <p>hello@brewhavencoffee.com</p>
+              </div>
+            </div>
+            <!-- Map Container -->
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!11m18!1m12!1m3!1d3023.1818227653556!2d-74.00412852342795!3d40.73602493614051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c165d2b%3A0xe543e33b9148d428!2sChelsea%20Market!5e0!3m2!1sen!2sus!4v1711200000000!5m2!1sen!2sus" 
+                width="100%" 
+                height="230" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade" 
+                title="Google Maps Chelsea Market NY - Brew Haven">
+              </iframe>
+            </div>
+          </div>
+          <!-- Contact Form Panel -->
+          <div class="contact-form-panel">
+            <form id="contact-form" class="contact-form" autocomplete="off" novalidate>
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" required placeholder="Prince Chandravanshi">
+                <span class="error-msg" id="name-error">Name is required.</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-email">Your Email Address</label>
+                <input type="email" id="contact-email" name="email" required placeholder="kartikprince0307@gmail.com.com">
+                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" required placeholder="General Inquiry">
+                <span class="error-msg" id="subject-error">Subject is required.</span>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">How can we help you?</label>
+                <textarea id="contact-message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                <span class="error-msg" id="message-error">Message is required.</span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+            
+            <!-- Success/Feedback Message -->
+            <div class="form-success-feedback" id="form-success-box">
+              <i class="fa-regular fa-circle-check feedback-icon"></i>
+              <h3>Thank You, Coffee Lover!</h3>
+              <p>Your message has been sent successfully. Our baristas will get back to you within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container grid-3 footer-grid">
+      <!-- About/Logo Column -->
+      <div class="footer-about">
+        <a href="#home" class="logo footer-logo">
+          <i class="fa-solid fa-mug-hot logo-icon"></i>
+          <span>Brew <span class="accent-text">Haven</span></span>
+        </a>
+        <p class="footer-desc">Brewing happiness, roasted meticulously, and serving community with love and expertise in every single drop.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+        </div>
+      </div>
+      <!-- Quick Links Column -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Our Roastery</a></li>
+          <li><a href="#menu">Artisan Menu</a></li>
+          <li><a href="#gallery">Cafe Gallery</a></li>
+          <li><a href="#testimonials">Customer Reviews</a></li>
+          <li><a href="#contact">Contact & Location</a></li>
+        </ul>
+      </div>
+      <!-- Open Hours Column -->
+      <div class="footer-hours">
+        <h3>Opening Hours</h3>
+        <ul class="hours-list">
+          <li><span>Monday - Friday</span> <span>07:00 AM - 08:00 PM</span></li>
+          <li><span>Saturday</span> <span>08:00 AM - 09:00 PM</span></li>
+          <li><span>Sunday</span> <span>08:00 AM - 06:00 PM</span></li>
+          <li><span class="closed-label">Holidays</span> <span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Bottom Copyright -->
+    <div class="footer-bottom">
+      <div class="container text-center">
+        <p>&copy; 2026 Brew Haven Coffee. All rights reserved. Designed with passion for coffee.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- SHOPPING CART SIDEBAR MODAL -->
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar-header">
+      <h2>Your Coffee Order</h2>
+      <button class="cart-close-btn" id="cart-close" aria-label="Close Cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <!-- Scrollable Items List -->
+    <div class="cart-items-container" id="cart-items-container">
+      <!-- Dynamic JS Content -->
+      <div class="empty-cart-message" id="empty-cart-message">
+        <i class="fa-solid fa-mug-saucer empty-cart-icon"></i>
+        <p>Your cart is empty.</p>
+        <p>Add some hot coffee or desserts to get started!</p>
+        <a href="#menu" class="btn btn-secondary btn-sm" id="cart-browse-btn">Browse Menu</a>
+      </div>
+    </div>
+    <!-- Cart Summary Block -->
+    <div class="cart-sidebar-footer" id="cart-sidebar-footer">
+      <div class="price-row">
+        <span>Subtotal:</span>
+        <span class="price-val" id="cart-subtotal">$0.00</span>
+      </div>
+      <div class="price-row">
+        <span>Taxes (8.25%):</span>
+        <span class="price-val" id="cart-tax">$0.00</span>
+      </div>
+      <hr>
+      <div class="price-row total-row">
+        <span>Estimated Total:</span>
+        <span class="price-val total-val" id="cart-total">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-block checkout-btn" id="cart-checkout-btn">Proceed to Checkout <i class="fa-solid fa-credit-card"></i></button>
+    </div>
+  </aside>
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <!-- CHECKOUT SUCCESS MODAL -->
+  <div class="modal-wrapper" id="checkout-modal">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-body text-center">
+        <div class="checkout-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <h2>Order Received!</h2>
+        <p>Your brewing ticket has been sent to our barista counter. We are preparing your cup of perfection right now.</p>
+        <div class="order-id-box">
+          Order Reference: <strong id="order-id-ref">BH-490382</strong>
+        </div>
+        <button class="btn btn-primary" id="checkout-done-btn">Back to Browsing</button>
+      </div>
+    </div>
+  </div>
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div class="lightbox-wrapper" id="lightbox-modal">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Gallery View"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-nav nav-prev" id="lightbox-prev" aria-label="Previous Image"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="lightbox-nav nav-next" id="lightbox-next" aria-label="Next Image"><i class="fa-solid fa-chevron-right"></i></button>
+    
+    <div class="lightbox-content-box">
+      <img src="assets/hero_bg.png" alt="Expanded Gallery View" id="lightbox-img">
+      <p class="lightbox-caption" id="lightbox-caption">Warm coffee lounge space</p>
+    </div>
+  </div>
+  <!-- BACK TO TOP BUTTON -->
+  <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  <!-- Custom JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
